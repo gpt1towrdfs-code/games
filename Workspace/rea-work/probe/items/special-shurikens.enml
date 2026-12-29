@@ -1,0 +1,300 @@
+item312
+{
+	name = Gayan Shuriken;
+
+	type = weapon;
+	secondaryType = dagger;
+	sprite = shuriken_earth.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = -34.0;
+	smoothFollow = true;
+
+	equipOffsetX = -34;
+	equipOffsetY = -12;
+
+	explosionEntity = fire_ball_explosion.ent;
+
+	attackCooldown = 340;
+	damage = 80;
+	speedBoost = 1.15;
+	jumpBoost = 1.03;
+	armorBoost = 0.9;
+
+	projectileLifetime = 950;
+
+	soundPack = light-blade;
+
+	persistAgainstProjectile = false;
+
+	autoPaintEntities = true;
+
+	projectileEntity = projectile_shuriken.ent;
+	projectileSpin = 21.0;
+	element = earth;
+
+	maxLevelAllowed = 15;
+
+	autoPaintColorA = 0.2652, 0.4, 0.2872, 1,   0, 0, 0, 1; // projectile
+
+	effectColor  = 0.663, 1.0, 0.718, 1,     0.3315, 0.5, 0.359, 1; // explosion/equip
+	effectColorB = 0.9945, 1.5, 1.077, 1,     0, 0, 0, 1; // explosion/equip
+
+	coinPrice = 4000;
+}
+
+item329
+{
+	name = Undines Shuriken;
+
+	type = weapon;
+	secondaryType = dagger;
+	sprite = shuriken_water.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = -34.0;
+	smoothFollow = true;
+
+	equipOffsetX = -34;
+	equipOffsetY = -12;
+
+	explosionEntity = fire_ball_explosion.ent;
+
+	attackCooldown = 360;
+	damage = 76;
+	speedBoost = 1.15;
+	jumpBoost = 1.03;
+	armorBoost = 0.8;
+
+	projectileLifetime = 1800;
+	projectileSpeed = 17;
+
+	soundPack = light-blade;
+
+	persistAgainstProjectile = false;
+
+	autoPaintEntities = true;
+
+	projectileEntity = projectile_shuriken.ent;
+	projectileSpin = 21.0;
+	element = water;
+	frost = true;
+
+	maxLevelAllowed = 15;
+
+	autoPaintColorA = 0.245, 0.3023, 0.3333, 1,   0, 0, 0, 1; // projectile
+
+	effectColor  = 0.735, 0.907, 1.0, 1,     0.735, 0.907, 1.0, 1; // explosion/equip
+	effectColorB = 0.735, 0.907, 1.0, 1,     0, 0, 0, 1; // explosion/equip
+
+	coinPrice = 4000;
+
+	lore = Undines Shuriken-desc;
+}
+
+item342
+{
+	name = Ifrits Shuriken;
+
+	type = weapon;
+	secondaryType = dagger;
+	sprite = shuriken_fire.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = -34.0;
+	smoothFollow = true;
+
+	equipOffsetX = -34;
+	equipOffsetY = -12;
+
+	explosionEntity = fire_ball_explosion.ent;
+
+	attackCooldown = 340;
+	damage = 74;
+	speedBoost = 1.15;
+	jumpBoost = 1.03;
+	armorBoost = 0.8;
+
+	poisonous = true;
+
+	explosionRange = 120;
+
+	projectileLifetime = 1400;
+
+	soundPack = light-blade;
+
+	persistAgainstProjectile = false;
+
+	autoPaintEntities = true;
+
+	projectileEntity = projectile_shuriken.ent;
+	projectileSpin = 21.0;
+	element = fire;
+
+	maxLevelAllowed = 15;
+
+	autoPaintColorA = 1, 0.639, 0.208, 1,   0, 0, 0, 1; // projectile
+
+	coinPrice = 4000;
+}
+
+item343
+{
+	name = Shooting Star Shuriken;
+
+	type = weapon;
+	secondaryType = dagger;
+	sprite = shuriken_light.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = -34.0;
+	smoothFollow = true;
+
+	equipOffsetX = -34;
+	equipOffsetY = -12;
+
+	explosionEntity = fire_ball_explosion.ent;
+
+	attackCooldown = 360;
+	damage = 84;
+	speedBoost = 1.18;
+	armorBoost = 0.8;
+
+	projectileLifetime = 1800;
+	projectileSpeed = 17;
+
+	soundPack = light-blade;
+
+	persistAgainstProjectile = false;
+
+	autoPaintEntities = true;
+
+	projectileEntity = projectile_shuriken.ent;
+	projectileSpin = 21.0;
+	element = light;
+
+	maxLevelAllowed = 15;
+
+	autoPaintColorA = 0.8, 0.7208, 0.5336, 1,    0, 0, 0, 1; // projectile
+
+	effectColor  = 1.0, 0.901, 0.667, 1.0,     0.996, 1.0, 0.667, 1; // explosion/equip
+	effectColorB = 1.0, 0.901, 0.667, 1.0,     0, 0, 0, 1; // explosion/equip
+
+	pierceCount = 1;
+	enablePierceAreaDamage = true;
+	text = armor-bypass-desc;
+
+	coinPrice = 4000;
+}
+
+item344
+{
+	name = Black Shuriken;
+
+	type = weapon;
+	secondaryType = dagger;
+	sprite = shuriken_dark.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = -34.0;
+	smoothFollow = true;
+
+	equipOffsetX = -38;
+	equipOffsetY = -16;
+
+	explosionEntity = explosion_dark_staff_beam_purple.ent;
+	explosionRange = 0;
+
+	attackCooldown = 350;
+	damage = 90;
+	speedBoost = 1.18;
+	jumpBoost = 1.06;
+	armorBoost = 0.55;
+
+	poisonous = true;
+
+	projectileLifetime = 1000;
+	projectileSpeed = 15;
+
+	soundPack = light-blade;
+
+	persistAgainstProjectile = false;
+
+	autoPaintEntities = true;
+
+	projectileEntity = projectile_shuriken.ent;
+	projectileSpin = 21.0;
+
+	element = darkness;
+
+	maxLevelAllowed = 15;
+
+	autoPaintColorA = 0.359, 0.239, 0.498, 1.0,    0, 0, 0, 1; // projectile
+
+	effectColor  = 1.0, 0.478, 0.875, 1.0,     0.718, 0.478, 0.996, 1.0; // explosion/equip
+	effectColorB = 1.0, 0.478, 0.875, 1.0,     0, 0, 0, 1; // explosion/equip
+
+	pierceCount = 1;
+	enablePierceAreaDamage = false;
+	text = pierce-weapon-std-desc;
+
+	coinPrice = 4000;
+}
+
+item345
+{
+	name = Steelblow Shuriken;
+
+	type = weapon;
+	secondaryType = dagger;
+	sprite = shuriken_air.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = -34.0;
+	smoothFollow = true;
+
+	equipOffsetX = -38;
+	equipOffsetY = -16;
+
+	explosionEntity = fire_ball_explosion.ent;
+	explosionRange = 0;
+
+	attackCooldown = 320;
+	damage = 70;
+	speedBoost = 1.28;
+	jumpBoost = 1.0;
+	armorBoost = 0.8;
+
+	projectileLifetime = 900;
+	projectileSpeed = 18;
+
+	soundPack = light-blade;
+
+	persistAgainstProjectile = false;
+
+	autoPaintEntities = true;
+
+	projectileEntity = projectile_shuriken.ent;
+	projectileSpin = 25.0;
+
+	element = air;
+
+	maxLevelAllowed = 15;
+
+	autoPaintColorA = 0.15775, 0.2265, 0.25, 1.0,    0, 0, 0, 1; // projectile
+
+	effectColor  = 0.631, 0.906, 1.0, 1.0,     0.3155, 0.453, 0.5, 1.0; // explosion/equip
+	effectColorB = 0.631, 0.906, 1.0, 1.0,     0, 0, 0, 1; // explosion/equip
+
+	pierceCount = 1;
+	enablePierceAreaDamage = false;
+	text = pierce-weapon-std-desc;
+
+	coinPrice = 4000;
+}

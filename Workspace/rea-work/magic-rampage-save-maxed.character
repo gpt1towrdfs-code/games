@@ -1,0 +1,277 @@
+character
+{
+	account = no_account_set;
+	accountDisplayName = no_account_set;
+	attackMinimumDistance = 64;
+	bagSlots = 36;
+	bodyColor = 4289789884;
+	bodySprite = character_body.png;
+	coins = 9999;
+	dropEyes = false;
+	enableAttackAnimation = true;
+	enableDamageAnimation = true;
+	enableDustEffects = true;
+	enableJumpEffects = true;
+	enableWalkDustEffects = true;
+	enableWalkOnWater = false;
+	eyeColor = 4284940236;
+	eyeSprite = eyeEvil;
+	facts = created-after-331:true\;hd-71331a87:true\;post-v760:true\;;
+	fieldOfView = 45;
+	gold = 9999;
+	hairSprite = helmet0;
+	idleTimeBeforeJump = 450;
+	jumpImpulse = 33;
+	keepClassHelm = false;
+	level = 1;
+	name = Slot 1;
+	passiveDamage = 0;
+	playTime = 0;
+	preciseAttack = false;
+	progress = 0;
+	resistance = 60;
+	runPendulum = 0;
+	scale = 1;
+	seriousDamageWaitTime = 450;
+	speed = 8;
+	version = 2.0;
+	walkDuringCooldown = false;
+	walkingDustStride = 100;
+	xp = 0;
+}
+
+equippedItem0
+{
+	level = 0;
+	originalSlot = 0;
+	reference = Special Dragon Vest;
+	stackSize = 1;
+}
+
+equippedItem1
+{
+	level = 15;
+	originalSlot = 1;
+	reference = Unleashed Kraken Sword;
+	stackSize = 1;
+}
+
+equippedItem2
+{
+	level = 15;
+	originalSlot = 2;
+	reference = Magic Cog;
+	stackSize = 1;
+}
+
+item0
+{
+	level = 0;
+	reference = Special Dragon Vest B;
+	stackSize = 1;
+}
+
+item1
+{
+	level = 0;
+	reference = Light Champion Set;
+	stackSize = 1;
+}
+
+item2
+{
+	level = 15;
+	reference = Cthulhu Set;
+	stackSize = 1;
+}
+
+item3
+{
+	level = 0;
+	reference = Light Spellmaster Suit;
+	stackSize = 1;
+}
+
+item4
+{
+	level = 0;
+	reference = Gayan Set;
+	stackSize = 1;
+}
+
+item5
+{
+	level = 15;
+	reference = Cataclysmic Plate;
+	stackSize = 1;
+}
+
+item6
+{
+	level = 10;
+	reference = Iron Widow;
+	stackSize = 1;
+}
+
+item7
+{
+	level = 15;
+	reference = Vest of Blessed Glory;
+	stackSize = 1;
+}
+
+item8
+{
+	level = 3;
+	reference = Champion Set;
+	stackSize = 1;
+}
+
+item9
+{
+	level = 10;
+	reference = Swamp Ranger Suit;
+	stackSize = 1;
+}
+
+item10
+{
+	level = 15;
+	reference = Creepy Crawler;
+	stackSize = 1;
+}
+
+item11
+{
+	level = 15;
+	reference = All Seeing Staff;
+	stackSize = 1;
+}
+
+item12
+{
+	level = 15;
+	reference = Voidcaller Staff;
+	stackSize = 1;
+}
+
+item13
+{
+	level = 15;
+	reference = Warden of Demons;
+	stackSize = 1;
+}
+
+item14
+{
+	level = 15;
+	reference = Destroyer of the Corrupted;
+	stackSize = 1;
+}
+
+item15
+{
+	level = 10;
+	reference = Desert Rogue Suit;
+	stackSize = 1;
+}
+
+item16
+{
+	level = 15;
+	reference = Magic Cookie;
+	stackSize = 1;
+}
+
+item17
+{
+	level = 15;
+	reference = Protector of the Oracle;
+	stackSize = 1;
+}
+
+item18
+{
+	level = 15;
+	reference = Interrogator;
+	stackSize = 1;
+}
+
+item19
+{
+	level = 15;
+	reference = All Seeing Sword;
+	stackSize = 1;
+}
+
+item20
+{
+	level = 10;
+	reference = Arcane Mage Suit;
+	stackSize = 1;
+}
+
+item21
+{
+	level = 6;
+	reference = Umbranian Tanker;
+	stackSize = 1;
+}
+
+item22
+{
+	level = 15;
+	reference = Sword of 1000 Lies;
+	stackSize = 1;
+}
+
+item23
+{
+	level = 6;
+	reference = Jungle Master;
+	stackSize = 1;
+}
+
+item24
+{
+	level = 15;
+	reference = Oasis Blade;
+	stackSize = 1;
+}
+
+item25
+{
+	level = 15;
+	reference = Spektator;
+	stackSize = 1;
+}
+
+item26
+{
+	level = 8;
+	reference = Dark Lord Set+;
+	stackSize = 1;
+}
+
+item27
+{
+	level = 15;
+	reference = Barrenlands Bandit Male;
+	stackSize = 1;
+}
+
+item28
+{
+	level = 15;
+	reference = Staff of the Wicked;
+	stackSize = 1;
+}
+
+item29
+{
+	level = 15;
+	reference = Robe of Imminent Fires;
+	stackSize = 1;
+}
+
+EOF____

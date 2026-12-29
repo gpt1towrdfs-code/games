@@ -1,0 +1,27 @@
+charge_blast
+{
+	name = charge_blast;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = portal_projectile.png;
+
+	attackCooldown = 0;
+	damage = 1;
+
+	knockback = 14;
+
+	soundPack = charge-blast;
+
+	pierceCount = 1;
+	enablePierceAreaDamage = true;
+
+	persistAgainstProjectile = true;
+	projectileEntity = projectile_charge_beam.ent;
+	projectileSpeed = 14.0;
+	invertProjectile = true;
+
+	element = darkness;
+	explosionEntity = explosion_charge_beam.ent;
+	explosionRange = 300;
+}

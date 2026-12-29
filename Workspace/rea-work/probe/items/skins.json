@@ -1,0 +1,2992 @@
+[
+    {
+        "key": "black-mage1",
+        "name": "Outcast Mage Hood",
+        "class_name": "black-mage",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage2",
+        "name": "Renegade Mage Hood",
+        "class_name": "black-mage",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "druid1",
+        "name": "Ancient Druid Mask",
+        "class_name": "druid",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "druid2",
+        "name": "Relentless Druid Helm",
+        "class_name": "druid",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior1",
+        "name": "Dark Knight Helm",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior2",
+        "name": "Renegade Knight Helm",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage1",
+        "name": "Forest Mage Hat",
+        "class_name": "high-mage",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage2",
+        "name": "Swamp Mage Hat",
+        "class_name": "high-mage",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "mage1",
+        "name": "Desert Mage Hat",
+        "class_name": "mage",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "mage2",
+        "name": "Smoky Mage Hat",
+        "class_name": "mage",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "paladin1",
+        "name": "Light Knight Helm",
+        "class_name": "paladin",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "paladin2",
+        "name": "Justice Knight Helm",
+        "class_name": "paladin",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "priest1",
+        "name": "White Bishop Mitra",
+        "class_name": "priest",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "priest2",
+        "name": "White Prophet Keffiyeh",
+        "class_name": "priest",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "ranger1",
+        "name": "Deserter Ranger Helm",
+        "class_name": "ranger",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "ranger2",
+        "name": "Outcast Ranger Helm",
+        "class_name": "ranger",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "rogue1",
+        "name": "Fine Rogue Hat",
+        "class_name": "rogue",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "rogue2",
+        "name": "Galant Rogue Hat",
+        "class_name": "rogue",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "thief1",
+        "name": "Black Ninja Hood",
+        "class_name": "thief",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "thief2",
+        "name": "Desert Ninja Hood",
+        "class_name": "thief",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "warlock1",
+        "name": "Cursed Warlock Hood",
+        "class_name": "warlock",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "warlock2",
+        "name": "Monstrous Warlock Hood",
+        "class_name": "warlock",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "warrior1",
+        "name": "Mighty Fighter Helm",
+        "class_name": "warrior",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "warrior2",
+        "name": "Gladiator Helm",
+        "class_name": "warrior",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor1",
+        "name": "Arcane Witchdoctor Mask",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_1",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor2",
+        "name": "Umbranian Doctor Mask",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_2",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor3",
+        "name": "skin-witchdoctor3",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior3",
+        "name": "skin-warrior3",
+        "class_name": "warrior",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock3",
+        "name": "skin-warlock3",
+        "class_name": "warlock",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief3",
+        "name": "skin-thief3",
+        "class_name": "thief",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue3",
+        "name": "skin-rogue3",
+        "class_name": "rogue",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger3",
+        "name": "skin-ranger3",
+        "class_name": "ranger",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest3",
+        "name": "skin-priest3",
+        "class_name": "priest",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin3",
+        "name": "skin-paladin3",
+        "class_name": "paladin",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage3",
+        "name": "skin-mage3",
+        "class_name": "mage",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage3",
+        "name": "skin-high-mage3",
+        "class_name": "high-mage",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior3",
+        "name": "skin-elite-warrior3",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid3",
+        "name": "skin-druid3",
+        "class_name": "druid",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage3",
+        "name": "skin-black-mage3",
+        "class_name": "black-mage",
+        "set_name": "basic2022_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor4",
+        "name": "skin-witchdoctor4",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior4",
+        "name": "skin-warrior4",
+        "class_name": "warrior",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock4",
+        "name": "skin-warlock4",
+        "class_name": "warlock",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief4",
+        "name": "skin-thief4",
+        "class_name": "thief",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue4",
+        "name": "skin-rogue4",
+        "class_name": "rogue",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger4",
+        "name": "skin-ranger4",
+        "class_name": "ranger",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest4",
+        "name": "skin-priest4",
+        "class_name": "priest",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin4",
+        "name": "skin-paladin4",
+        "class_name": "paladin",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage4",
+        "name": "skin-mage4",
+        "class_name": "mage",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage4",
+        "name": "skin-high-mage4",
+        "class_name": "high-mage",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior4",
+        "name": "skin-elite-warrior4",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid4",
+        "name": "skin-druid4",
+        "class_name": "druid",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage4",
+        "name": "skin-black-mage4",
+        "class_name": "black-mage",
+        "set_name": "basic2022_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor5",
+        "name": "skin-witchdoctor5",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior5",
+        "name": "skin-warrior5",
+        "class_name": "warrior",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock5",
+        "name": "skin-warlock5",
+        "class_name": "warlock",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief5",
+        "name": "skin-thief5",
+        "class_name": "thief",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue5",
+        "name": "skin-rogue5",
+        "class_name": "rogue",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger5",
+        "name": "skin-ranger5",
+        "class_name": "ranger",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest5",
+        "name": "skin-priest5",
+        "class_name": "priest",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin5",
+        "name": "skin-paladin5",
+        "class_name": "paladin",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage5",
+        "name": "skin-mage5",
+        "class_name": "mage",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage5",
+        "name": "skin-high-mage5",
+        "class_name": "high-mage",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior5",
+        "name": "skin-elite-warrior5",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid5",
+        "name": "skin-druid5",
+        "class_name": "druid",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage5",
+        "name": "skin-black-mage5",
+        "class_name": "black-mage",
+        "set_name": "basic2022_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor6",
+        "name": "skin-witchdoctor6",
+        "class_name": "witchdoctor",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior6",
+        "name": "skin-warrior6",
+        "class_name": "warrior",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock6",
+        "name": "skin-warlock6",
+        "class_name": "warlock",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief6",
+        "name": "skin-thief6",
+        "class_name": "thief",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue6",
+        "name": "skin-rogue6",
+        "class_name": "rogue",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger6",
+        "name": "skin-ranger6",
+        "class_name": "ranger",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest6",
+        "name": "skin-priest6",
+        "class_name": "priest",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin6",
+        "name": "skin-paladin6",
+        "class_name": "paladin",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage6",
+        "name": "skin-mage6",
+        "class_name": "mage",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage6",
+        "name": "skin-high-mage6",
+        "class_name": "high-mage",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior6",
+        "name": "skin-elite-warrior6",
+        "class_name": "elite-warrior",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid6",
+        "name": "skin-druid6",
+        "class_name": "druid",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage6",
+        "name": "skin-black-mage6",
+        "class_name": "black-mage",
+        "set_name": "basic2023_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor7",
+        "name": "skin-witchdoctor7",
+        "class_name": "witchdoctor",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior7",
+        "name": "skin-warrior7",
+        "class_name": "warrior",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock7",
+        "name": "skin-warlock7",
+        "class_name": "warlock",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief7",
+        "name": "skin-thief7",
+        "class_name": "thief",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue7",
+        "name": "skin-rogue7",
+        "class_name": "rogue",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger7",
+        "name": "skin-ranger7",
+        "class_name": "ranger",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest7",
+        "name": "skin-priest7",
+        "class_name": "priest",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin7",
+        "name": "skin-paladin7",
+        "class_name": "paladin",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage7",
+        "name": "skin-mage7",
+        "class_name": "mage",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage7",
+        "name": "skin-high-mage7",
+        "class_name": "high-mage",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior7",
+        "name": "skin-elite-warrior7",
+        "class_name": "elite-warrior",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid7",
+        "name": "skin-druid7",
+        "class_name": "druid",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage7",
+        "name": "skin-black-mage7",
+        "class_name": "black-mage",
+        "set_name": "basic2023_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor8",
+        "name": "skin-witchdoctor8",
+        "class_name": "witchdoctor",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior8",
+        "name": "skin-warrior8",
+        "class_name": "warrior",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock8",
+        "name": "skin-warlock8",
+        "class_name": "warlock",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief8",
+        "name": "skin-thief8",
+        "class_name": "thief",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue8",
+        "name": "skin-rogue8",
+        "class_name": "rogue",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger8",
+        "name": "skin-ranger8",
+        "class_name": "ranger",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest8",
+        "name": "skin-priest8",
+        "class_name": "priest",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin8",
+        "name": "skin-paladin8",
+        "class_name": "paladin",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage8",
+        "name": "skin-mage8",
+        "class_name": "mage",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage8",
+        "name": "skin-high-mage8",
+        "class_name": "high-mage",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior8",
+        "name": "skin-elite-warrior8",
+        "class_name": "elite-warrior",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid8",
+        "name": "skin-druid8",
+        "class_name": "druid",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage8",
+        "name": "skin-black-mage8",
+        "class_name": "black-mage",
+        "set_name": "basic2023_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor9",
+        "name": "Arcane Witchdoctor Mask",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "warrior9",
+        "name": "Mighty Fighter Helm",
+        "class_name": "warrior",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "warlock9",
+        "name": "Cursed Warlock Hood",
+        "class_name": "warlock",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "thief9",
+        "name": "Black Ninja Hood",
+        "class_name": "thief",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "rogue9",
+        "name": "Fine Rogue Hat",
+        "class_name": "rogue",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "ranger9",
+        "name": "Deserter Ranger Helm",
+        "class_name": "ranger",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "priest9",
+        "name": "White Bishop Mitra",
+        "class_name": "priest",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "paladin9",
+        "name": "Light Knight Helm",
+        "class_name": "paladin",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "mage9",
+        "name": "Desert Mage Hat",
+        "class_name": "mage",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage9",
+        "name": "Forest Mage Hat",
+        "class_name": "high-mage",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior9",
+        "name": "Dark Knight Helm",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "druid9",
+        "name": "Ancient Druid Mask",
+        "class_name": "druid",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage9",
+        "name": "Outcast Mage Hood",
+        "class_name": "black-mage",
+        "set_name": "basic2022_9",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 200,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor11",
+        "name": "skin-witchdoctor11",
+        "class_name": "witchdoctor",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior11",
+        "name": "skin-warrior11",
+        "class_name": "warrior",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock11",
+        "name": "skin-warlock11",
+        "class_name": "warlock",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief11",
+        "name": "skin-thief11",
+        "class_name": "thief",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue11",
+        "name": "skin-rogue11",
+        "class_name": "rogue",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger11",
+        "name": "skin-ranger11",
+        "class_name": "ranger",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest11",
+        "name": "skin-priest11",
+        "class_name": "priest",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin11",
+        "name": "skin-paladin11",
+        "class_name": "paladin",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage11",
+        "name": "skin-mage11",
+        "class_name": "mage",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage11",
+        "name": "skin-high-mage11",
+        "class_name": "high-mage",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior11",
+        "name": "skin-elite-warrior11",
+        "class_name": "elite-warrior",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid11",
+        "name": "skin-druid11",
+        "class_name": "druid",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage11",
+        "name": "skin-black-mage11",
+        "class_name": "black-mage",
+        "set_name": "basic2024_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor12",
+        "name": "skin-witchdoctor12",
+        "class_name": "witchdoctor",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior12",
+        "name": "skin-warrior12",
+        "class_name": "warrior",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock12",
+        "name": "skin-warlock12",
+        "class_name": "warlock",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief12",
+        "name": "skin-thief12",
+        "class_name": "thief",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue12",
+        "name": "skin-rogue12",
+        "class_name": "rogue",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger12",
+        "name": "skin-ranger12",
+        "class_name": "ranger",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest12",
+        "name": "skin-priest12",
+        "class_name": "priest",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin12",
+        "name": "skin-paladin12",
+        "class_name": "paladin",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage12",
+        "name": "skin-mage12",
+        "class_name": "mage",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage12",
+        "name": "skin-high-mage12",
+        "class_name": "high-mage",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior12",
+        "name": "skin-elite-warrior12",
+        "class_name": "elite-warrior",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.047,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid12",
+        "name": "skin-druid12",
+        "class_name": "druid",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage12",
+        "name": "skin-black-mage12",
+        "class_name": "black-mage",
+        "set_name": "basic2024_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor10",
+        "name": "Umbranian Doctor Mask",
+        "class_name": "witchdoctor",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior10",
+        "name": "Gladiator Helm",
+        "class_name": "warrior",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock10",
+        "name": "Monstrous Warlock Hood",
+        "class_name": "warlock",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief10",
+        "name": "Desert Ninja Hood",
+        "class_name": "thief",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue10",
+        "name": "Galant Rogue Hat",
+        "class_name": "rogue",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger10",
+        "name": "Outcast Ranger Helm",
+        "class_name": "ranger",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest10",
+        "name": "White Prophet Keffiyeh",
+        "class_name": "priest",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin10",
+        "name": "Justice Knight Helm",
+        "class_name": "paladin",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage10",
+        "name": "Smoky Mage Hat",
+        "class_name": "mage",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage10",
+        "name": "Swamp Mage Hat",
+        "class_name": "high-mage",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior10",
+        "name": "Renegade Knight Helm",
+        "class_name": "elite-warrior",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid10",
+        "name": "Relentless Druid Helm",
+        "class_name": "druid",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage10",
+        "name": "Renegade Mage Hood",
+        "class_name": "black-mage",
+        "set_name": "basic2022_10",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor13",
+        "name": "skin-witchdoctor13",
+        "class_name": "witchdoctor",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior13",
+        "name": "skin-warrior13",
+        "class_name": "warrior",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock13",
+        "name": "skin-warlock13",
+        "class_name": "warlock",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief13",
+        "name": "skin-thief13",
+        "class_name": "thief",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue13",
+        "name": "skin-rogue13",
+        "class_name": "rogue",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger13",
+        "name": "skin-ranger13",
+        "class_name": "ranger",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest13",
+        "name": "skin-priest13",
+        "class_name": "priest",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin13",
+        "name": "skin-paladin13",
+        "class_name": "paladin",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage13",
+        "name": "skin-mage13",
+        "class_name": "mage",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage13",
+        "name": "skin-high-mage13",
+        "class_name": "high-mage",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior13",
+        "name": "skin-elite-warrior13",
+        "class_name": "elite-warrior",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid13",
+        "name": "skin-druid13",
+        "class_name": "druid",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage13",
+        "name": "skin-black-mage13",
+        "class_name": "black-mage",
+        "set_name": "basic2024_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor14",
+        "name": "skin-witchdoctor14",
+        "class_name": "witchdoctor",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior14",
+        "name": "skin-warrior14",
+        "class_name": "warrior",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock14",
+        "name": "skin-warlock14",
+        "class_name": "warlock",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief14",
+        "name": "skin-thief14",
+        "class_name": "thief",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.047,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue14",
+        "name": "skin-rogue14",
+        "class_name": "rogue",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger14",
+        "name": "skin-ranger14",
+        "class_name": "ranger",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest14",
+        "name": "skin-priest14",
+        "class_name": "priest",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.047,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin14",
+        "name": "skin-paladin14",
+        "class_name": "paladin",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage14",
+        "name": "skin-mage14",
+        "class_name": "mage",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage14",
+        "name": "skin-high-mage14",
+        "class_name": "high-mage",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior14",
+        "name": "skin-elite-warrior14",
+        "class_name": "elite-warrior",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid14",
+        "name": "skin-druid14",
+        "class_name": "druid",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage14",
+        "name": "skin-black-mage14",
+        "class_name": "black-mage",
+        "set_name": "basic2024_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor15",
+        "name": "skin-witchdoctor15",
+        "class_name": "witchdoctor",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior15",
+        "name": "skin-warrior15",
+        "class_name": "warrior",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock15",
+        "name": "skin-warlock15",
+        "class_name": "warlock",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief15",
+        "name": "skin-thief15",
+        "class_name": "thief",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue15",
+        "name": "skin-rogue15",
+        "class_name": "rogue",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger15",
+        "name": "skin-ranger15",
+        "class_name": "ranger",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest15",
+        "name": "skin-priest15",
+        "class_name": "priest",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin15",
+        "name": "skin-paladin15",
+        "class_name": "paladin",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage15",
+        "name": "skin-mage15",
+        "class_name": "mage",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage15",
+        "name": "skin-high-mage15",
+        "class_name": "high-mage",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior15",
+        "name": "skin-elite-warrior15",
+        "class_name": "elite-warrior",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid15",
+        "name": "skin-druid15",
+        "class_name": "druid",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage15",
+        "name": "skin-black-mage15",
+        "class_name": "black-mage",
+        "set_name": "basic2025_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor16",
+        "name": "skin-witchdoctor16",
+        "class_name": "witchdoctor",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior16",
+        "name": "skin-warrior16",
+        "class_name": "warrior",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock16",
+        "name": "skin-warlock16",
+        "class_name": "warlock",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief16",
+        "name": "skin-thief16",
+        "class_name": "thief",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue16",
+        "name": "skin-rogue16",
+        "class_name": "rogue",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger16",
+        "name": "skin-ranger16",
+        "class_name": "ranger",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest16",
+        "name": "skin-priest16",
+        "class_name": "priest",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin16",
+        "name": "skin-paladin16",
+        "class_name": "paladin",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage16",
+        "name": "skin-mage16",
+        "class_name": "mage",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage16",
+        "name": "skin-high-mage16",
+        "class_name": "high-mage",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior16",
+        "name": "skin-elite-warrior16",
+        "class_name": "elite-warrior",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid16",
+        "name": "skin-druid16",
+        "class_name": "druid",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage16",
+        "name": "skin-black-mage16",
+        "class_name": "black-mage",
+        "set_name": "basic2025_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor17",
+        "name": "skin-witchdoctor17",
+        "class_name": "witchdoctor",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warrior17",
+        "name": "skin-warrior17",
+        "class_name": "warrior",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "warlock17",
+        "name": "skin-warlock17",
+        "class_name": "warlock",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "thief17",
+        "name": "skin-thief17",
+        "class_name": "thief",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "rogue17",
+        "name": "skin-rogue17",
+        "class_name": "rogue",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "ranger17",
+        "name": "skin-ranger17",
+        "class_name": "ranger",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "priest17",
+        "name": "skin-priest17",
+        "class_name": "priest",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "paladin17",
+        "name": "skin-paladin17",
+        "class_name": "paladin",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "mage17",
+        "name": "skin-mage17",
+        "class_name": "mage",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage17",
+        "name": "skin-high-mage17",
+        "class_name": "high-mage",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior17",
+        "name": "skin-elite-warrior17",
+        "class_name": "elite-warrior",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "druid17",
+        "name": "skin-druid17",
+        "class_name": "druid",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage17",
+        "name": "skin-black-mage17",
+        "class_name": "black-mage",
+        "set_name": "basic2025_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 500,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor18",
+        "name": "skin-witchdoctor18",
+        "class_name": "witchdoctor",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior18",
+        "name": "skin-warrior18",
+        "class_name": "warrior",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock18",
+        "name": "skin-warlock18",
+        "class_name": "warlock",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief18",
+        "name": "skin-thief18",
+        "class_name": "thief",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue18",
+        "name": "skin-rogue18",
+        "class_name": "rogue",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger18",
+        "name": "skin-ranger18",
+        "class_name": "ranger",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest18",
+        "name": "skin-priest18",
+        "class_name": "priest",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin18",
+        "name": "skin-paladin18",
+        "class_name": "paladin",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage18",
+        "name": "skin-mage18",
+        "class_name": "mage",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage18",
+        "name": "skin-high-mage18",
+        "class_name": "high-mage",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior18",
+        "name": "skin-elite-warrior18",
+        "class_name": "elite-warrior",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid18",
+        "name": "skin-druid18",
+        "class_name": "druid",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage18",
+        "name": "skin-black-mage18",
+        "class_name": "black-mage",
+        "set_name": "basic2025_4",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor19",
+        "name": "skin-witchdoctor19",
+        "class_name": "witchdoctor",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior19",
+        "name": "skin-warrior19",
+        "class_name": "warrior",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock19",
+        "name": "skin-warlock19",
+        "class_name": "warlock",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief19",
+        "name": "skin-thief19",
+        "class_name": "thief",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue19",
+        "name": "skin-rogue19",
+        "class_name": "rogue",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger19",
+        "name": "skin-ranger19",
+        "class_name": "ranger",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest19",
+        "name": "skin-priest19",
+        "class_name": "priest",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "Paladin19",
+        "name": "skin-paladin19",
+        "class_name": "paladin",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage19",
+        "name": "skin-mage19",
+        "class_name": "mage",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage19",
+        "name": "skin-high-mage19",
+        "class_name": "high-mage",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior19",
+        "name": "skin-elite-warrior19",
+        "class_name": "elite-warrior",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid19",
+        "name": "skin-druid19",
+        "class_name": "druid",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage19",
+        "name": "skin-black-mage19",
+        "class_name": "black-mage",
+        "set_name": "basic2025_5",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor20",
+        "name": "skin-witchdoctor20",
+        "class_name": "witchdoctor",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior20",
+        "name": "skin-warrior20",
+        "class_name": "warrior",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock20",
+        "name": "skin-warlock20",
+        "class_name": "warlock",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief20",
+        "name": "skin-thief20",
+        "class_name": "thief",
+        "set_name": "basic2025_6",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue20",
+        "name": "skin-rogue20",
+        "class_name": "rogue",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger20",
+        "name": "skin-ranger20",
+        "class_name": "ranger",
+        "set_name": "basic2025_6",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest20",
+        "name": "skin-priest20",
+        "class_name": "priest",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin20",
+        "name": "skin-paladin20",
+        "class_name": "paladin",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage20",
+        "name": "skin-mage20",
+        "class_name": "mage",
+        "set_name": "basic2025_6",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage20",
+        "name": "skin-high-mage20",
+        "class_name": "high-mage",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior20",
+        "name": "skin-elite-warrior20",
+        "class_name": "elite-warrior",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid20",
+        "name": "skin-druid20",
+        "class_name": "druid",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage20",
+        "name": "skin-black-mage20",
+        "class_name": "black-mage",
+        "set_name": "basic2025_6",
+        "auto_paint": true,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor21",
+        "name": "skin-witchdoctor21",
+        "class_name": "witchdoctor",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "warrior21",
+        "name": "skin-warrior21",
+        "class_name": "warrior",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "warlock21",
+        "name": "skin-warlock21",
+        "class_name": "warlock",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "thief21",
+        "name": "skin-thief21",
+        "class_name": "thief",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "rogue21",
+        "name": "skin-rogue21",
+        "class_name": "rogue",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "ranger21",
+        "name": "skin-ranger21",
+        "class_name": "ranger",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "priest21",
+        "name": "skin-priest21",
+        "class_name": "priest",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "paladin21",
+        "name": "skin-paladin21",
+        "class_name": "paladin",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "mage21",
+        "name": "skin-mage21",
+        "class_name": "mage",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage21",
+        "name": "skin-high-mage21",
+        "class_name": "high-mage",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior21",
+        "name": "skin-elite-warrior21",
+        "class_name": "elite-warrior",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "druid21",
+        "name": "skin-druid21",
+        "class_name": "druid",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage21",
+        "name": "skin-black-mage21",
+        "class_name": "black-mage",
+        "set_name": "basic2026_1",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 600,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor22",
+        "name": "skin-witchdoctor22",
+        "class_name": "witchdoctor",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior22",
+        "name": "skin-warrior22",
+        "class_name": "warrior",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock22",
+        "name": "skin-warlock22",
+        "class_name": "warlock",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief22",
+        "name": "skin-thief22",
+        "class_name": "thief",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue22",
+        "name": "skin-rogue22",
+        "class_name": "rogue",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger22",
+        "name": "skin-ranger22",
+        "class_name": "ranger",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest22",
+        "name": "skin-priest22",
+        "class_name": "priest",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin22",
+        "name": "skin-paladin22",
+        "class_name": "paladin",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage22",
+        "name": "skin-mage22",
+        "class_name": "mage",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage22",
+        "name": "skin-high-mage22",
+        "class_name": "high-mage",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior22",
+        "name": "skin-elite-warrior22",
+        "class_name": "elite-warrior",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid22",
+        "name": "skin-druid22",
+        "class_name": "druid",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage22",
+        "name": "skin-black-mage22",
+        "class_name": "black-mage",
+        "set_name": "basic2026_2",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "black-mage23",
+        "name": "skin-black-mage23",
+        "class_name": "black-mage",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "druid23",
+        "name": "skin-druid23",
+        "class_name": "druid",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "elite-warrior23",
+        "name": "skin-elite-warrior23",
+        "class_name": "elite-warrior",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "high-mage23",
+        "name": "skin-high-mage23",
+        "class_name": "high-mage",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "mage23",
+        "name": "skin-mage23",
+        "class_name": "mage",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "paladin23",
+        "name": "skin-paladin23",
+        "class_name": "paladin",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "priest23",
+        "name": "skin-priest23",
+        "class_name": "priest",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "ranger23",
+        "name": "skin-ranger23",
+        "class_name": "ranger",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "rogue23",
+        "name": "skin-rogue23",
+        "class_name": "rogue",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "thief23",
+        "name": "skin-thief23",
+        "class_name": "thief",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.03,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warlock23",
+        "name": "skin-warlock23",
+        "class_name": "warlock",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "warrior23",
+        "name": "skin-warrior23",
+        "class_name": "warrior",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    },
+    {
+        "key": "witchdoctor23",
+        "name": "skin-witchdoctor23",
+        "class_name": "witchdoctor",
+        "set_name": "basic2026_3",
+        "auto_paint": false,
+        "depth_offset": 0.041,
+        "price": 400,
+        "play_pass": true
+    }
+]

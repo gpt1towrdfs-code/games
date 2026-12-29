@@ -1,0 +1,474 @@
+item306
+{
+	name = Necromorphicon;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_necro.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -48;
+	equipOffsetY = -8;
+
+	attackCooldown = 550;
+	damage = 39;
+	explosionRange = 160;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	speedBoost = 1.0;
+	jumpBoost  = 1.0;
+
+	armorBoost = 0.6;
+
+	pierceCount = 1;
+	enablePierceAreaDamage = true;
+
+	text = armor-bypass-desc;
+	lore = Necromorphicon-lore;
+
+	projectileEntity = projectile_necro_dagger.ent;
+
+	element = darkness;
+	projectileSpeed = 12.0;
+
+	maxLevelAllowed = 15;
+
+	fixedPrice = 10;
+	explosionEntity = death_beam_explosion.ent;
+}
+
+item322
+{
+	name = The Oxymos Codex;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_light.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 450;
+	damage = 44;
+	explosionRange = 200;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	armorBoost = 0.8;
+	speedBoost = 1.1;
+
+	pierceCount = 1;
+	enablePierceAreaDamage = true;
+
+	text = armor-bypass-desc;
+	lore = The Oxymos Codex-lore;
+
+	projectileEntity = projectile_grimoire_light.ent;
+	explosionEntity = explosion_light_beam.ent;
+
+	element = light;
+	invertProjectile = true;
+	projectileSpeed = 12.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3000;
+	fixedPrice = 500000;
+}
+
+item330
+{
+	name = Compendium of Trees;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_earth.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 550;
+	damage = 52;
+	explosionRange = 250;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	armorBoost = 1.2;
+	speedBoost = 1.04;
+	jumpBoost = 1.02;
+
+	pierceCount = 1;
+	enablePierceAreaDamage = true;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_grimoire_earth.ent;
+	explosionEntity = nature_staff_explosion_2.ent;
+
+	element = earth;
+	invertProjectile = true;
+	projectileSpeed = 12.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3000;
+	fixedPrice = 500000;
+}
+
+item332
+{
+	name = The Abyssal Scrolls;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_water.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 500;
+	damage = 52;
+	explosionRange = 240;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	speedBoost = 1.05;
+
+	pierceCount = 3;
+	enablePierceAreaDamage = true;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_grimoire_water.ent;
+	explosionEntity = water_staff_explosion.ent;
+
+	element = water;
+	invertProjectile = true;
+	projectileSpeed = 14.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3000;
+	fixedPrice = 500000;
+}
+
+item336
+{
+	name = The Testament of Ifrit;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_fire.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 400;
+	damage = 38;
+	explosionRange = 220;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	speedBoost = 1.07;
+
+	pierceCount = 4;
+	enablePierceAreaDamage = true;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_grimoire_fire.ent;
+	explosionEntity = explosion_epic_fire_ball.ent;
+
+	element = fire;
+	invertProjectile = true;
+	projectileSpeed = 15.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3700;
+	fixedPrice = 500000;
+}
+
+item337
+{
+	name = The Arachnid Codex;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_2.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 500;
+	damage = 42;
+	explosionRange = 210;
+	poisonous = true;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	armorBoost = 0.75;
+	speedBoost = 1.04;
+	jumpBoost = 1.04;
+
+	pierceCount = 2;
+	enablePierceAreaDamage = true;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_grimoire_sword_red_spider.ent;
+	explosionEntity = death_beam_explosion.ent;
+
+	invertProjectile = false;
+	projectileSpeed = 14.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3000;
+	fixedPrice = 500000;
+}
+
+item343
+{
+	name = The Word of the Wind;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_air.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 500;
+	damage = 51;
+	explosionRange = 150;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	armorBoost = 0.8;
+	speedBoost = 1.08;
+
+	pierceCount = 2;
+	enablePierceAreaDamage = true;
+
+	text = armor-bypass-desc;
+	lore = The Word of the Wind-desc;
+
+	projectileEntity = projectile_grimoire_air.ent;
+	explosionEntity = explosion_air_striker.ent;
+
+	element = air;
+	invertProjectile = false;
+	projectileSpeed = 14.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3000;
+	fixedPrice = 500000;
+}
+
+item351
+{
+	name = Tome of the Sands;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_anubis.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 450;
+	damage = 66;
+	explosionRange = 0;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	armorBoost = 0.5;
+	speedBoost = 1.1;
+
+	pierceCount = 2;
+	enablePierceAreaDamage = true;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_tome_of_the_sands.ent;
+	explosionEntity = explosion_sand_dagger.ent;
+
+	element = air;
+	invertProjectile = false;
+	projectileSpeed = 14.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 3900;
+	fixedPrice = 500000;
+}
+
+item352
+{
+	name = The Daemon Codices;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_dark.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 400;
+	damage = 54;
+	explosionRange = 180;
+
+	knockback = 0;
+
+	element = darkness;
+
+	speedBoost = 1.0;
+	jumpBoost  = 1.07;
+
+	armorBoost = 0.8;
+
+	soundPack = power;
+
+	pierceCount = 2;
+	enablePierceAreaDamage = false;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_grimoire_dark.ent;
+	explosionEntity = explosion_dark_staff_beam_purple.ent;
+
+	invertProjectile = true;
+	projectileSpeed = 16.0;
+
+	maxLevelAllowed = 15;
+
+	coinPrice = 4000;
+	fixedPrice = 500000;
+}
+
+item353
+{
+	name = The Ancient Codices;
+
+	type = weapon;
+	secondaryType = grimoire;
+	sprite = spellbook_1.png;
+
+	depthOffset = -0.04;
+
+	equippedAngle = 0.0;
+	smoothFollow = true;
+
+	smoothFollow = 0.2;
+
+	equipOffsetX = -38;
+	equipOffsetY = -6;
+
+	attackCooldown = 450;
+	damage = 50;
+	explosionRange = 120;
+
+	knockback = 0;
+
+	soundPack = power;
+
+	speedBoost = 1.04;
+	jumpBoost = 1.06;
+
+	pierceCount = 0;
+	enablePierceAreaDamage = false;
+	text = armor-bypass-desc;
+
+	projectileEntity = projectile_grimoire_lunar.ent;
+	explosionEntity = explosion_dark_staff_beam_purple.ent;
+
+	projectileSpeed = 16;
+	projectileSpin = 14;
+
+	maxLevelAllowed = 15;
+
+	autoPaintEntities = true;
+	autoPaintSwitchesProjectileSprite = false;
+	effectColor     =   0.51224, 0.63264, 0.8, 1,    0.2094, 0.2586, 0.327, 1;   // explosion/equip
+	effectColorB    =   0.51224, 0.63264, 0.8, 1,    0,   0,   0,   1; // explosion/equip
+
+	coinPrice = 5500;
+	fixedPrice = 500000;
+
+	lore = The Ancient Codices-lore;
+}
